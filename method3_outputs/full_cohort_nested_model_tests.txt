@@ -1,0 +1,20 @@
+[1] "Secondary PCs beyond PC1-2:"
+Analysis of Variance Table
+
+Model 1: log_hsCRP ~ PC1 + PC2
+Model 2: log_hsCRP ~ PC1 + PC2 + PC3 + PC4 + PC5 + PC6 + PC7 + PC8
+  Res.Df    RSS Df Sum of Sq     F    Pr(>F)    
+1   4378 5405.7                                 
+2   4372 4806.3  6    599.44 90.88 < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+[1] "Dominant PCs beyond PC3-8:"
+Analysis of Variance Table
+
+Model 1: log_hsCRP ~ PC3 + PC4 + PC5 + PC6 + PC7 + PC8
+Model 2: log_hsCRP ~ PC1 + PC2 + PC3 + PC4 + PC5 + PC6 + PC7 + PC8
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1   4374 5296.6                                  
+2   4372 4806.3  2     490.4 223.04 < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
