@@ -1,0 +1,9 @@
+
+	Pairwise comparisons using Wilcoxon rank sum test with continuity correction 
+
+data:  results$hsCRP and results$Cluster 
+
+  1   
+2 0.42
+
+P value adjustment method: holm 

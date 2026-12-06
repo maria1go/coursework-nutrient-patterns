@@ -1,0 +1,6 @@
+
+	Kruskal-Wallis rank sum test
+
+data:  hsCRP by Cluster
+Kruskal-Wallis chi-squared = 16.484, df = 1, p-value = 4.906e-05
+
