@@ -1,0 +1,2 @@
+"Remove","Components","Scale_scores","Scenario","Selected_PCs","Residual_variance_pct","Retained_PC_variance_pct","Residual_energy_pct","Best_k","Silhouette","Smallest_cluster","Min_size_met","Successful_resamples","Mean_ARI","Median_ARI","ARI_Q25","ARI_Q75","Error"
+"PC1",1,FALSE,"PC1_1PC_raw","PC2",70.5669887960075,18.3071202219011,25.9428955865223,2,0.538527570701655,1611,TRUE,100,0.538731786448119,0.559127183768831,0.248053278958196,0.858113024888746,""

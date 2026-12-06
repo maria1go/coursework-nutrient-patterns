@@ -1,0 +1,4 @@
+"Model","Purpose","N","R2","Adjusted_R2"
+"Sparse_PCA","Primary association",4071,0.0920013162047391,0.0911080563092199
+"PC2_PC5","Equal-dimension PCA comparator",4071,0.0926012435821198,0.0917085738758553
+"Cluster","Exploratory clustering",4071,0.0232055816904003,0.0229655240796089

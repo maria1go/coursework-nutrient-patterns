@@ -1,0 +1,49 @@
+$Cluster
+
+Call:
+lm(formula = log_hsCRP ~ Cluster, data = m1_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.7943 -0.7526 -0.0254  0.7480  2.1799 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.58700    0.01951   30.09   <2e-16 ***
+Cluster1    -0.46630    0.03101  -15.04   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.9677 on 4069 degrees of freedom
+Multiple R-squared:  0.05263,	Adjusted R-squared:  0.0524 
+F-statistic: 226.1 on 1 and 4069 DF,  p-value: < 2.2e-16
+
+
+$Continuous_PC
+
+Call:
+lm(formula = reformulate(colnames(m1_T)[m1_reg_ids], response = "log_hsCRP"), 
+    data = m1_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-2.82443 -0.69743 -0.01133  0.68419  2.43104 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.40248    0.01425  28.235  < 2e-16 ***
+PC2          0.26665    0.01426  18.704  < 2e-16 ***
+PC3          0.06667    0.01426   4.676 3.02e-06 ***
+PC4         -0.12572    0.01426  -8.819  < 2e-16 ***
+PC5         -0.01218    0.01426  -0.855   0.3929    
+PC6          0.03935    0.01426   2.760   0.0058 ** 
+PC7          0.15010    0.01426  10.529  < 2e-16 ***
+PC8          0.21625    0.01426  15.169  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.9095 on 4063 degrees of freedom
+Multiple R-squared:  0.1643,	Adjusted R-squared:  0.1629 
+F-statistic: 114.1 on 7 and 4063 DF,  p-value: < 2.2e-16
+
+
